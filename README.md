@@ -52,12 +52,12 @@ Software engineer with experience and a keen interest in platforms. Previously i
 <!-- WEATHER:START -->
 | | Time | Temp | Conditions |
 |:--|:----:|:----:|:-----------|
-| Today | 11:00 | 25°C | ☁️ overcast clouds |
-| Today | 14:00 | 25°C | ☁️ overcast clouds |
-| Today | 17:00 | 25°C | ☁️ overcast clouds |
-| Today | 20:00 | 25°C | ☁️ overcast clouds |
-| Today | 23:00 | 23°C | ☁️ broken clouds |
-| Tmrw | 02:00 | 22°C | ☀️ clear sky |
+| Today | 02:00 | 24°C | ☁️ broken clouds |
+| Today | 05:00 | 24°C | ☁️ broken clouds |
+| Today | 08:00 | 25°C | ⛅ scattered clouds |
+| Today | 11:00 | 33°C | ☀️ clear sky |
+| Today | 14:00 | 34°C | ⛅ scattered clouds |
+| Today | 17:00 | 31°C | ⛅ scattered clouds |
 <!-- WEATHER:END -->
 
 ---
